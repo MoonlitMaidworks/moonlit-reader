@@ -1,0 +1,18 @@
+{
+  "volumes": {
+    "vol1": [
+      {
+        "name": "Linnea",
+        "role": "Chief Archivist",
+        "bio": "Keeps the observatory star charts and nightly weather ledgers.",
+        "first_chapter": 1
+      },
+      {
+        "name": "Bram",
+        "role": "Clockmaker",
+        "bio": "Maintains the brass pendulum and dome gears.",
+        "first_chapter": 2
+      }
+    ]
+  }
+}

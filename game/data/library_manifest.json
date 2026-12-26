@@ -1,0 +1,12 @@
+{
+  "volumes": [
+    {
+      "id": "vol1",
+      "number": 1,
+      "title": "The Clockwork Observatory",
+      "subtitle": "Sample Volume",
+      "version": "1.0.0",
+      "cover": "vol1.jpg"
+    }
+  ]
+}

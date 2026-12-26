@@ -1,0 +1,46 @@
+{
+  "id": "vol1",
+  "number": 1,
+  "title": "The Clockwork Observatory",
+  "subtitle": "Sample Volume",
+  "version": "1.0.0",
+  "cover": "vol1.jpg",
+  "changelog": "Initial sample volume",
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Chapter 1: Brass and Starlight",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The brass dome above North Hill turned once every hour, keeping slow company with the tide. Inside, rows of glass lenses caught the last amber light from the harbor."
+        },
+        {
+          "type": "plate",
+          "image": "v1c01_p1.jpg",
+          "caption": "The brass observatory dome at dusk."
+        },
+        {
+          "type": "p",
+          "text": "Linnea set her ledger beside the star chart and tapped the barometer glass. Tap any paragraph in Moonlit Reader to try the offline note queue, or tap the illustration above to test fullscreen pinch-to-zoom."
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Chapter 2: The Second Meridian",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "By midnight, Bram had tuned the pendulum clock to the tenth of a second. Open the Cast overlay in this chapter to see how spoiler-safe filtering unlocks characters only once you reach their first appearance."
+        },
+        {
+          "type": "p",
+          "text": "Your reading position, theme, and font size are saved automatically across restarts."
+        }
+      ]
+    }
+  ]
+}
