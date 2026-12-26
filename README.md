@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/moonlitmaidworks-banner.png" alt="MoonlitMaidworks" width="560">
+</p>
+
 # Moonlit Reader
 
 An offline-first, illustrated Android book reader **and two-way reader–writer companion**, built in **Godot 4.7** by the **MoonlitMaidworks** multi-agent studio.
@@ -50,3 +54,7 @@ The app is built from **9 screens and overlays**:
 
 - **Zero bundled secrets:** `game/scripts/sync_config.gd` is an empty stub. Wireless sync stays off unless you supply your own repository and local build-time token.
 - **Strict URL & path guards:** Content sync restricts all reads to a single configured prefix and rejects non-`https://` update URLs.
+
+---
+
+© MoonlitMaidworks
